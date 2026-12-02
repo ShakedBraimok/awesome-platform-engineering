@@ -59,6 +59,7 @@ _______________________________________________
 - [CyCloid](https://www.cycloid.io/solutions/self-service-portal) — Platform engineering and self-service portal for DevOps teams.
 - [Flanksource Mission Control](https://www.flanksource.com) — Kubernetes-centric dashboard and internal developer portal.
 - [KubeStellar Console](https://github.com/kubestellar/console) — Multi-cluster Kubernetes management console with AI-powered insights, MCP integration, and real-time observability across edge and cloud clusters.
+- [EnvMap](https://github.com/ammar-hassoun/envmap) — Open-source, self-hosted DevOps control plane: multi-cluster Kubernetes UI, GitOps values through Git, certificate tracking, a PAM that records SSH, RDP and VNC sessions, and an MCP server for AI clients.
 
 ## Internal Developers Platforms
 - [Humanitec](https://humanitec.com/) — Platform orchestrator for building custom Internal Developer Platforms (IDPs).
