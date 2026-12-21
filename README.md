@@ -98,6 +98,7 @@ _______________________________________________
 - [Terraform CDK](https://developer.hashicorp.com/terraform/cdktf) — Define Terraform infrastructure using standard programming languages.
 - [Wing](https://www.wing.cloud/) — Programming language designed specifically for cloud applications.
 - [OpenTofu](https://opentofu.org/) — Community-driven, open-source fork of Terraform.
+- [oxid](https://github.com/ops0-ai/oxid) - Terraform and OpenTofu engine with per-resource state and locks for concurrent agents and pipelines.
 
 ## Policy as Code & Guardrails
 - [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) — General-purpose policy engine to enforce unified guardrails across the platform stack.
