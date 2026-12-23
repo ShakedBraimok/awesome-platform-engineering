@@ -106,11 +106,13 @@ _______________________________________________
 ## Secrets Management & Security
 - [Infisical](https://infisical.com/) — Open-source secret management platform engineered specifically to optimize developer workflows and security.
 - [Akeyless](https://www.akeyless.io/) — Secrets management SaaS platform offering vaultless encryption and automated secrets lifecycle.
+- [trstctl](https://github.com/ctlplne/trstctl) — Issues temporary database credentials to workloads and manages lease renewal and revocation.
 
 ## Monitoring & Alerting
 - [Keep](https://www.github.com/keephq/keep) — Open-source alert management and orchestration platform.
 - [Canary Checker](https://canarychecker.io) — Kubernetes-native synthetic monitoring and health checking tool.
 - [KubeStellar Console](https://console.kubestellar.io) — Open source AI-powered multi-cluster Kubernetes dashboard with real-time observability.
+- [probectl](https://github.com/ctlplne/probectl) — Runs scheduled DNS, TCP and HTTP checks from multiple sites to help isolate service failures.
 
 ## FinOps & Cloud Cost Management
 - [Cloud Waste Scanner](https://cloud-waste-scanner.com) — Tool for identifying and eliminating cloud resource waste.
