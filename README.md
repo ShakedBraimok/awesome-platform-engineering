@@ -121,4 +121,5 @@ _______________________________________________
 - [Aquifer-ai](https://aquifer-ai.dev) — Open source Context Lake for organization agents.
 - [LiteLLM](https://litellm.ai/) — Call all LLM APIs using the OpenAI format (AI Gateway).
 - [Langfuse](https://langfuse.com/) — Open source LLM engineering platform (Observability, Analytics, Prompt Management).
+- [Manifest](https://manifest.build) — Open-source LLM gateway deployable with Docker, featuring OpenAI- and Anthropic-compatible endpoints, fallback routing, and per-key spending limits.
 - [Portkey](https://portkey.ai/) — Enterprise AI gateway and observability platform for production LLM apps.
