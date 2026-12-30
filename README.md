@@ -114,6 +114,7 @@ _______________________________________________
 
 ## FinOps & Cloud Cost Management
 - [Cloud Waste Scanner](https://cloud-waste-scanner.com) — Tool for identifying and eliminating cloud resource waste.
+- [Cloudwright](https://github.com/xmpuspus/cloudwright) - Estimates monthly cloud costs by component and region from a YAML architecture spec.
 - [Infracost](https://www.infracost.io/) — Cloud cost estimates for Terraform inside pull requests, shifting FinOps left directly to developers.
 - [Kubecost](https://www.kubecost.com/) — Real-time Kubernetes cost monitoring, allocation, and capacity management for platform teams.
 
